@@ -1,5 +1,8 @@
 # Pulse
 
+> This project is archived and no longer maintained; it was a standalone project built on sample data.
+> The technical write-up now lives in my profile repository: [pulse-hyperloglog.md](https://github.com/sinnercode228/sinnercode228/blob/main/notes/pulse-hyperloglog.md).
+
 Cookieless web analytics and HTTP uptime monitoring in one dashboard. An 843-byte tracker sends pageviews to a Fastify API. The server folds them into per-minute, hourly and daily rollups in SQLite, keeps a HyperLogLog visitor sketch in every rollup row, and streams a live feed over WebSocket. The same TypeScript engine (`packages/core`) also runs in a Web Worker, which is how the demo works without a backend.
 
 Demo (static build on GitHub Pages): https://sinnercode228.github.io/pulse-analytics/ · [Русская версия](#русская-версия)
@@ -275,6 +278,9 @@ Built by Грешный Котик (sinnercode). I take freelance work like this
 ---
 
 ## Русская версия
+
+> Проект в архиве и больше не поддерживается; это был самостоятельный проект на демонстрационных данных.
+> Технический разбор теперь лежит в репозитории моего профиля: [pulse-hyperloglog.md](https://github.com/sinnercode228/sinnercode228/blob/main/notes/pulse-hyperloglog.md).
 
 Pulse — веб-аналитика без cookies и мониторинг доступности HTTP-эндпоинтов в одном дашборде. Трекер весит 843 байта после минификации и шлёт просмотры в Fastify; сервер сворачивает их в поминутные, почасовые и дневные роллапы в SQLite, с HyperLogLog-скетчем посетителей в каждой строке, и стримит живую ленту по WebSocket. Тот же движок на TypeScript (`packages/core`) работает в Web Worker, поэтому демо на GitHub Pages обходится без сервера: https://sinnercode228.github.io/pulse-analytics/
 
