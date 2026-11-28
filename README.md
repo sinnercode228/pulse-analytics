@@ -273,7 +273,7 @@ Nine, the most serious first. I reproduced 1 with requests to a running server o
 8. **The dashboard does not go further back than 30 days** ([`ranges.ts:22`](web/src/lib/ranges.ts#L22), used by `shiftRange` and by the custom range in [`RangePicker.tsx:96-115`](web/src/components/RangePicker.tsx#L96-L115)), although the server keeps day rollups indefinitely.
 9. **Custom events are parsed and dropped, and hash-only navigation is not tracked.** The payload type has an event-name field `n` ([`api.ts:65-66`](packages/core/src/api.ts#L65-L66)) and `decodePayload` keeps it ([`parse.ts:48`](server/src/ingest/parse.ts#L48)), but `toPageview` never reads it and the tracker never sends it. The tracker wraps `pushState`/`replaceState` and listens for `popstate`, not `hashchange` ([`tracker.ts:46-55`](server/tracker/tracker.ts#L46-L55)).
 
-Built by Грешный Котик (sinnercode). I take freelance work like this: Telegram [@sinnercode](https://t.me/sinnercode). License: [MIT](LICENSE).
+Built by sinnercode. Open to full-time and contract roles: Telegram [@sinnercode](https://t.me/sinnercode). License: [MIT](LICENSE).
 
 ---
 
@@ -345,4 +345,4 @@ API читает список сайтов один раз при старте (
 8. Дашборд не даёт уйти дальше 30 дней назад ([`ranges.ts:22`](web/src/lib/ranges.ts#L22)), хотя дневные роллапы хранятся бессрочно.
 9. Поле `n` (имя события) парсится и выбрасывается ([`parse.ts:48`](server/src/ingest/parse.ts#L48)), кастомных событий нет. Навигация только по хэшу не отслеживается: `hashchange` никто не слушает ([`tracker.ts:46-55`](server/tracker/tracker.ts#L46-L55)).
 
-Автор — Грешный Котик, беру заказы на похожие задачи: Telegram [@sinnercode](https://t.me/sinnercode). Лицензия [MIT](LICENSE).
+Автор — sinnercode. Ищу работу в штате или на контракте: Telegram [@sinnercode](https://t.me/sinnercode). Лицензия [MIT](LICENSE).
